@@ -1,0 +1,22 @@
+#1. Initiate variables
+listOfNumbers = []
+newNumber = 1
+sum = 0
+average = 0
+largest = 0
+#2. get values
+print("Enter a list of numbers, type 0 when finished.")
+while newNumber != 0:
+    newNumber = int(input("Enter number: "))
+    if newNumber != 0:
+       listOfNumbers.append(newNumber)
+       sum += newNumber
+       if newNumber > largest:
+           largest = newNumber
+#3. do work
+average = sum /  len(listOfNumbers)
+#4. print out results
+print(f"The sum is: {sum}")
+print(f"The average is: {average:.2f}")
+print(f"The largest number is: {largest}")
+print(listOfNumbers)
